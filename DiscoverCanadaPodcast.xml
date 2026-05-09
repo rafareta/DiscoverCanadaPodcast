@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Discover Canada: Audio Study Guide</title>
+    <link>https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/discover-canada.html</link>
+    <language>en-ca</language>
+    <itunes:author>Government of Canada</itunes:author>
+    <description>The official study guide for the Canadian Citizenship test: Discover Canada: The Rights and Responsibilities of Citizenship.</description>
+    <itunes:type>serial</itunes:type>
+    <itunes:category text="Education" />
+    <itunes:explicit>no</itunes:explicit>
+
+    <item>
+      <title>01 - Notice</title>
+      <description>Introductory notice for the Discover Canada guide.</description>
+      <enclosure url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/01-notice.mp3" length="448000" type="audio/mpeg" />
+      <guid isPermaLink="false">can-cit-01</guid>
+      <itunes:duration>00:00:28</itunes:duration>
+    </item>
+
+    <item>
+      <title>02 - The Oath of Citizenship</title>
+      <description>The official Oath of Citizenship for Canada.</description>
+      <enclosure url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/02-the-oath-of-citizenship.mp3" length="1760000" type="audio/mpeg" />
+      <guid isPermaLink="false">can-cit-02</guid>
+      <itunes:duration>00:01:50</itunes:duration>
+    </item>
+
+    <item>
+      <title>03 - Message to Our Readers</title>
+      <enclosure url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/03-message-to-our-readers.mp3" length="2352000" type="audio/mpeg" />
+      <guid isPermaLink="false">can-cit-03</guid>
+      <itunes:duration>00:02:27</itunes:duration>
+    </item>
+
+    <item>
+      <title>04 - Applying for Citizenship</title>
+      <enclosure url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/04-applying-for-citizenship.mp3" length="3024000" type="audio/mpeg" />
+      <guid isPermaLink="false">can-cit-04</guid>
+      <itunes:duration>00:03:09</itunes:duration>
+    </item>
+
+    <item>
+      <title>05 - Rights and Responsibilities of Citizenship</title>
+      <enclosure url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/05-rights-and-responsibilities.mp3" length="6688000" type="audio/mpeg" />
+      <guid isPermaLink="false">can-cit-05</guid>
+      <itunes:duration>00:06:58</itunes:duration>
+    </item>
+
+    <item>
+      <title>06 - Who We Are</title>
+      <enclosure url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/06-who-we-are.mp3" length="10944000" type="audio/mpeg" />
+      <guid isPermaLink="false">can-cit-06</guid>
+      <itunes:duration>00:11:24</itunes:duration>
+    </item>
+
+    <item>
+      <title>07 - Canada's History</title>
+      <enclosure url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/07-canada-history.mp3" length="39520000" type="audio/mpeg" />
+      <guid isPermaLink="false">can-cit-07</guid>
+      <itunes:duration>00:41:10</itunes:duration>
+    </item>
+
+    <item>
+      <title>08 - Modern Canada</title>
+      <enclosure url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/08-modern-canada.mp3" length="14720000" type="audio/mpeg" />
+      <guid isPermaLink="false">can-cit-08</guid>
+      <itunes:duration>00:15:20</itunes:duration>
+    </item>
+
+    <item>
+      <title>09 - How Canadians Govern Themselves</title>
+      <enclosure url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/09-how-canadians-govern-themselves.mp3" length="7424000" type="audio/mpeg" />
+      <guid isPermaLink="false">can-cit-09</guid>
+      <itunes:duration>00:07:44</itunes:duration>
+    </item>
+
+    <item>
+      <title>10 - Federal Elections</title>
+      <enclosure url="https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/10-federal-elections.mp3" length="12752000" type="audio/mpeg" />
+      <guid isPermaLink="false">can-cit-10</guid>
+      <itunes:duration>00:13:17</itunes:duration>
+    </item>
+
+  </channel>
+</rss>
